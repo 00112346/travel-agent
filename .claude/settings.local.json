@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(npm install *)",
+      "Bash(python -m pytest tests/ -v --tb=short)",
+      "Bash(\"D:\\\\Anaconda\\\\python.exe\" -m pytest tests/test_intent.py tests/test_context.py tests/test_recommender.py -v --tb=short)",
+      "Bash(git config *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
